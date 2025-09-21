@@ -214,18 +214,6 @@ const bigProjects = {
   subtitle: "Algunos de los proyectos personales en los que estoy trabajado",
   projects: [
     {
-      image: require("./assets/images/webdeveloperhints.png"),
-      projectName: "Web Developer Hints",
-      projectDesc: "Notas sobre desarrollo web y programación",
-      footerLink: [
-        {
-          name: "Visita el sitio web",
-          url: "https://webdeveloperhints.com",
-        },
-        //  you can add extra buttons here.
-      ],
-    },
-    {
       image: require("./assets/images/miraeljuego.png"),
       projectName: "MiraElJuego",
       projectDesc: "Prácticas de programación con ReactJS",
@@ -235,20 +223,7 @@ const bigProjects = {
           url: "https://miraeljuego.com/",
         },
       ],
-    },
-    /*
-    {
-      image: require("./assets/images/joobslot.png"),
-      projectName: "Joobslot",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-      footerLink: [
-        {
-          name: "Visita el sitio web",
-          url: "https://joobslot.com",
-        },
-      ],
-    },
-    */
+    }
   ],
   display: true, // Set false to hide this section, defaults to true
 };
@@ -319,45 +294,10 @@ const blogSection = {
 
   blogs: [
     {
-      url:
-        "https://webdeveloperhints.com/lifehacks/7-libros-de-programacion-que-debes-leer.html",
-      title: "7 libros sobre programación que son esenciales",
+      url: "https://arthurolg.com",
+      title: "Blog sobre tecnología",
       description:
-        "Libros que debes leer para mejorar como programador. Recuerda que programar es un arte y el objetivo es reducir la complejidad.",
-    },
-    {
-      url:
-        "https://webdeveloperhints.com/develop/buenas-practicas-de-desarrollo.html",
-      title: "Buenas prácticas de programación",
-      description:
-        "Cuando desarrollamos software es importante incluir el proceso de documentar al momento de escribir el código, cuando las ideas aún están frescas.",
-    },
-    {
-      url:
-        "https://webdeveloperhints.com/develop/las-4-etapas-del-desarrollo.html",
-      title: "4 Etapas para el desarrollo de software",
-      description:
-        "No existe el tiempo idóneo, desde mi experiencia es mejor trabajar basándonos en objetivos y que el cliente se involucre para que pueda revisar los avances.",
-    },
-    {
-      url: "https://webdeveloperhints.com/uxui/sitios-web-responsivos.html",
-      title: "¿Qué es el diseño responsivo?",
-      description:
-        "Muchos consideran el diseño responsivo como una tendencia que nació debido al crecimiento en el uso de aplicaciones para dispositivos móviles.",
-    },
-    {
-      url:
-        "https://webdeveloperhints.com/marketing/seo-aplicado-en-sitios-web.html",
-      title: "Ideas para mejorar el posicionamiento web",
-      description:
-        "Un sitio en línea puede ser la puerta de entrada a un mercado digital, funcionando las 24 horas del día, los 365 días del año.",
-    },
-    {
-      url:
-        "https://webdeveloperhints.com/uxui/gist-snippets-sobre-interfaces.html",
-      title: "GitHub Gist",
-      description:
-        "Snippets que te ayudarán a con el desarrollo de sitios web.",
+        "Tu fuente de información sobre tecnología, programación y videojuegos",
     },
   ],
   display: true, // Set false to hide this section, defaults to true
