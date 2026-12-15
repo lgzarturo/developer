@@ -89,9 +89,14 @@
   <body>
     <aside aria-label="Sobre este sitio" style="background: #fff; color: #222; padding: 1rem;">
       Este sitio archiva un reto de cinco días con React.
-      <a href="https://lgzarturo.com/">Ver perfil profesional de Arturo</a>.
+      <a id="archive-profile-link" href="https://lgzarturo.com/">Ver perfil profesional de Arturo</a>.
     </aside>
     <noscript>Activa JavaScript para abrir el reto interactivo.</noscript>
+    <script>
+      document.getElementById("archive-profile-link").addEventListener("click", function () {
+        gtag("event", "archive_profile_click", { destination_domain: "lgzarturo.com" });
+      });
+    </script>
     <div id="root"></div>
     <!--
       This HTML file is a template.
